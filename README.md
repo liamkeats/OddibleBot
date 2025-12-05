@@ -50,7 +50,7 @@ utils.py        # Grouping, deduping, scoring, deeplink formatting, and message 
 oddible_cog.py  # Discord cog that wires everything together into commands
 bot.py          # Minimal example bot wiring the cog into a discord.py Bot (for local testing)
 __init__.py     # Marks this directory as a Python package
-``` :contentReference[oaicite:2]{index=2}
+```
 
 ---
 
